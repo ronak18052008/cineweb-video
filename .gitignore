@@ -1,0 +1,17 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Temporary outputs & generated media
+*.log
+*.mp4
+*.webm
+*.mov
+node_modules/
