@@ -1,0 +1,18 @@
+{
+  "name": "cineweb-video",
+  "displayName": "CineWeb Video Studio",
+  "version": "1.0.0",
+  "description": "Higgsfield-style cinematic AI video direction (camera presets, Director's Panel specs, server-side Higgsfield API pipelines) paired with performance-safe website video integration (hero loops, scroll scrubbing, FFmpeg encoding, and dynamic embeds).",
+  "author": {
+    "name": "Ronak Marvaniya",
+    "url": "https://github.com/ronak18052008"
+  },
+  "homepage": "https://github.com/ronak18052008/cineweb-video",
+  "repository": "https://github.com/ronak18052008/cineweb-video",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Design a Higgsfield-style shot plan and prompt with locked camera motion for my product hero video",
+    "Add a server-side Higgsfield API video generation endpoint and polling UI to my Next.js site",
+    "Optimize and embed an AI-generated video as an LCP-safe hero background or scroll-scrubbed section"
+  ]
+}
